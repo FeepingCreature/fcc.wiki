@@ -63,8 +63,8 @@ Neat also knows expression tuples, which have the form "(ex1, ex2)". The type of
 
 Neat knows pointers. A pointer has the form "TYPE*". A pointer contains the address of a value of type TYPE.
 
-For a pointer expression, it can be dereferenced (accessed) by writing "\*EXPR"; if EXPR is of type "TYPE*", the type of "\*EXPR" is "TYPE".
-A reference expression (which has a known position in memory) can be referenced (its address taken) by writing "&EXPR"; if EXPR is of type "TYPE", the type of "&EXPR" is "TYPE*".
+For a pointer expression, it can be dereferenced (accessed) by writing "\*EXPR"; if EXPR is of type "TYPE\*", the type of "\*EXPR" is "TYPE".
+A reference expression (which has a known position in memory) can be referenced (its address taken) by writing "&EXPR"; if EXPR is of type "TYPE", the type of "&EXPR" is "TYPE\*".
 
 "null" is a void pointer, initialized to zero. It implicitly converts to any other pointer type. "null" is the "null pointer", and the default initializer for pointers.
 
