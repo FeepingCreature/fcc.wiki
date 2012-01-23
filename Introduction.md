@@ -1,6 +1,6 @@
 Neat is a C-like language. Knowledge of C is recommended. At the least, you need to know these concepts: function, variable, declaration, type, scoping. If you do not know any of these, ask a programmer to explain.
 
-== Basics ==
+# Basics
 
 Neat files have the extension ".nt". Every file is a module. Every file starts with a <i>module statement</i>, "module <modulename>; ". For instance, the file a/b/c.nt is "module a.b.c; ", or "module b.c; ", or "module c; ".
 
@@ -18,7 +18,7 @@ Neat knows statements. Statements are terminated by semicolons.
 
 Neat knows expressions. Expressions are things that have a value and a type.
 
-== Types ==
+# Types
 
 Neat knows the following basic types (size in bytes in parentheses): void(?), char(1), byte(1), short(2), int(4), long(8), float(4), double(8).
 
@@ -26,7 +26,7 @@ void means "no type".
 
 Neat knows constructed types. Constructed types are created by combining other types.
 
-== Expressions ==
+# Expressions
 
 Numbers are expressions. Numbers may contain underscores for clarity. Numbers have the type "int", except if they are of the form "0.5" (double) or "0.5f" (float).
 
@@ -43,13 +43,13 @@ However, expressions can _always_ be cast to types of the same size.
 
 Example: "float:4", "float[]: [2, 3, 4]" (though: better is [2f, 3, 4]).
 
-== Statements ==
+# Statements
 
 Neat knows variable declarations. Variable declarations are statements or expressions. Defining a variable has the syntax "TYPE variablename1, variable2 = initializer-expression, variable3"; When the variable is created, it will be initialized with the initializer expression, or otherwise to zero.
 
 The type may be "auto", in which case the type of each variable will be taken from its initializer expression. Example: "auto i = 4; " is equivalent to "int i = 4; ".
 
-== Tuples ==
+# Tuples
 
 Neat knows type tuples. A type tuple is an ordered set of types. A type tuple is specified via "(TYPE, TYPE, TYPE)".
 
@@ -59,7 +59,7 @@ Example: "(int, float) a; ". "a" is a variable of type "(int, float)"; that is, 
 
 Neat also knows expression tuples, which have the form "(ex1, ex2)". The type of an expression tuple is a tuple of the types of its expressions.
 
-== Pointers ==
+# Pointers
 
 Neat knows pointers. A pointer has the form "TYPE*". A pointer contains the address of a value of type TYPE.
 
@@ -68,7 +68,7 @@ A reference expression (which has a known position in memory) can be referenced 
 
 "null" is a void pointer, initialized to zero. It implicitly converts to any other pointer type. "null" is the "null pointer", and the default initializer for pointers.
 
-== Arrays ==
+# Arrays
 
 Neat knows arrays. An array has the form "TYPE[]". An array is equivalent to a tuple of "(int, TYPE*)"; the length of the array and a pointer to the array data.
 
@@ -88,13 +88,13 @@ If "index" is omitted, the expression is called the "full slice" (EXPR[]). This 
 
 [ex, ex, ex] is an array literal. All expressions must be convertible to the type of the first expression. The type is (type-of ex)[].
 
-== Strings ==
+# Strings
 
 "text" is a string. string is defined as an alias of "char[]".
 
 "something something" may also be a <i>Format String</i>. This is the case if it contains things like "$varname" or "$(expression)". Format strings are implicitly converted to a concatenation; for instance, "$a $b" is equivalent to ""~__format_expr(a)~" "~__format_expr(b). Note that __format_expr is not its real name - the compiler has built-in formatting capabilities for most types. Just use "$(expr)" to access them.
 
-== Ranges and Slices ==
+# Ranges and Slices
 
 Neat knows ranges. A range is an expression that has the form "EX1 .. EX2"; read "from EX1 to EX2". The range represents an ordered range of values from EX1 to EX2 in steps of 1. The range is start-inclusive, end-exclusive.
 
@@ -108,7 +108,7 @@ In the context of an array index, "$" is a shortcut for "array.length".
 
 Example: "hello world"[6..$] == "world".
 
-== Functions ==
+# Functions
 
 Modules contain functions. Functions have return values and parameters. Parameters have a type and a name. Parameters must be provided (in order) when calling a function.
 
@@ -124,7 +124,7 @@ The function return type may be given as "auto"; in that case, it will be taken 
 
 One module must contain a function called "main"; this module is the main module. The main function must have the return types "void" or "int", and may take a parameter of "string[] args".
 
-== Statements Again ==
+# Statements Again
 
 Scopes are statements. A scope is a "{", followed by a list of statements, followed by "}". A scope is a namespace. Executing a scope means executing all its statements, in order. Scopes must not be terminated by semicolons.
 
@@ -132,7 +132,7 @@ Assignments are statements. An assignment has the form "a = b; ".
 
 Assignments can be combined with an arithmetic operator: the form "a ?= b; " is equivalent to "a = a ? b; ".
 
-== LValue Expressions ==
+# LValue Expressions
 
 Expressions may be "lvalue expressions". An lvalue expression (or lvalue) is an expression that can be assigned to. It is called an lvalue because it is a value that may stand on the <b>l</b>eft side of an assignment.
 Non-lvalue expressions are thus "rvalues".
@@ -143,7 +143,7 @@ Variable declarations may be expressions; in that case, declaring multiple varia
 
 Example: "int (a, b) = (2, 3); ".
 
-== Function Calls ==
+# Function Calls
 
 A function followed by an expression that matches its parameters is a function call expression. Evaluating it calls the function with the argument and produces its return value.
 
@@ -154,7 +154,7 @@ You are not required to understand that sentence; just know that any function ca
 
 If a function does not take parameters, the empty tuple may sometimes be omitted. "foo();" is the same as "foo;".
 
-== Statements, Once More ==
+# Statements, Once More
 
 A return statement has the form "return EXPRESSION; ". It returns EXPRESSION from the current function. If the return type is "void", the EXPRESSION must be omitted.
 
@@ -168,11 +168,11 @@ The While statement has the form "while conditional statement". While conditiona
 
 The C for loop statement is supported. "for" can also be used as an alias for "while".
 
-== Conditionals ==
+# Conditionals
 
 Neat knows conditionals. A conditional is a testable thing, which can be either true or false when tested. Conditionals may implicitly convert to bool; otherwise, use the "eval" keyword. Conditionals include "a == b", "a <= b", "a > b", "a" (equivalent to "a != null" or "a != 0").
 
-== Iterators ==
+# Iterators
 
 Neat knows iterators.
 
@@ -197,13 +197,13 @@ Most iterators do not have a declarable type. The use of "auto" is thus required
 
 There are some built-in iterators but I think they're really beyond the scope of this document. Go ask feep (advanced classes!).
 
-== Function pointers ==
+# Function pointers
 
 A function pointer is an expression containing the address of a function. Function pointers can be called like regular functions. A function pointer type has the form "RETURN_TYPE function(PARAMETERS)" and is syntactically comparable to a function declaration.
 
 Example: int add(int a, b) { return a+b; } int function(int, int) addfun = &add;
 
-== Delegates ==
+# Delegates
 
 Functions may be nested in other functions, and access the surrounding function's variables via a hidden context pointer. The address of such a function cannot be reduced to a function pointer, since the context pointer must also be stored. The combination of function pointer and context is called a delegate. A delegate type has the form "RETURN_TYPE delegate(PARAMETERS)", and is equivalent to "(RETURN_TYPE function(PARAMETERS, void*), void*)".
 
