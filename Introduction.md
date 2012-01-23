@@ -92,7 +92,7 @@ If "index" is omitted, the expression is called the "full slice" (EXPR[]). This 
 
 "text" is a string. string is defined as an alias of "char[]".
 
-"something something" may also be a <i>Format String</i>. This is the case if it contains things like "$varname" or "$(expression)". Format strings are implicitly converted to a concatenation; for instance, "$a $b" is equivalent to ""~__format_expr(a)~" "~__format_expr(b). Note that __format_expr is not its real name - the compiler has built-in formatting capabilities for most types. Just use "$(expr)" to access them.
+"something something" may also be a <i>Format String</i>. This is the case if it contains things like "$varname" or "$(expression)". Format strings are implicitly converted to a concatenation; for instance, "$a $b" is equivalent to ""~\__format_expr(a)~" "~\__format_expr(b). Note that \__format_expr is not its real name - the compiler has built-in formatting capabilities for most types. Just use "$(expr)" to access them.
 
 # Ranges and Slices
 
