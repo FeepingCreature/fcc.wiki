@@ -205,6 +205,6 @@ Example: int add(int a, b) { return a+b; } int function(int, int) addfun = &add;
 
 # Delegates
 
-Functions may be nested in other functions, and access the surrounding function's variables via a hidden context pointer. The address of such a function cannot be reduced to a function pointer, since the context pointer must also be stored. The combination of function pointer and context is called a delegate. A delegate type has the form "RETURN_TYPE delegate(PARAMETERS)", and is equivalent to "(RETURN_TYPE function(PARAMETERS, void*), void*)".
+Functions may be nested in other functions, and access the surrounding function's variables via a hidden context pointer. The address of such a function cannot be reduced to a function pointer, since the context pointer must also be stored. The combination of function pointer and context is called a delegate. A delegate type has the form "RETURN_TYPE delegate(PARAMETERS)", and is equivalent to "(RETURN_TYPE function(PARAMETERS, void\*), void\*)".
 
 Note that the delegate of a nested function is only valid as long as the surrounding functions exist! You cannot escape, via return or global variables, references to a nested function beyond the lifetime of its context.
