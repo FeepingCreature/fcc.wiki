@@ -1,1 +1,1 @@
-Welcome to the fcc wiki! [Here](StyleGuide)'s a style guide, [here](Introduction)'s a basic introduction to the language.
+Welcome to the fcc wiki! [Here](wiki/StyleGuide)'s a style guide, [here](wiki/Introduction)'s a basic introduction to the language.
