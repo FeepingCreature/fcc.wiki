@@ -2,7 +2,7 @@ Common questions and helpful answers for fcc, the Neat compiler
 
 * Why is there a std.sound?
 
- * In Neat, std does not mean "as specified in a standard". It is more similar to "default". As such, std.sound.alsa does not mean that the language is fundamentally standardized on ALSA, but that this is the default ALSA binding.
+ * In Neat, std does not mean "as specified in a standard". It is more similar to "default". As such, std.sound.alsa does not mean that the language is fundamentally standardized on ALSA, but that this is the default ALSA binding. Since the Neat standard modules are only compiled if they're actually imported, programs that don't use ALSA don't pay for having it there. Note that the std namespace is not finalized and may undergo renames.
 
 * What is the relation between Neat and D?
 
