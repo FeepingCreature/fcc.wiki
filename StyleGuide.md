@@ -14,7 +14,8 @@ Example:
     import std.(lib.(opengl.(,sdl), freetype2), file, time); // bad
 
 **SYNTAX-1**: When choosing identifier names, consider using:
-  * ALLCAPS for compile-time variables, like template arguments (but not expression aliases)
-  * CamelCase for user-defined composite types, like structs and classes
-  * lowerCaseCamelCaps for functions
-  * lisp-style-identifiers for global variables.
+
+* ALLCAPS for compile-time variables, like template arguments (but not expression aliases)
+* CamelCase for user-defined composite types, like structs and classes
+* lowerCaseCamelCaps for functions
+* lisp-style-identifiers for global variables.
