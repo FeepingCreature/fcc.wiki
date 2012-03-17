@@ -19,3 +19,5 @@ Example:
 * CamelCase for user-defined composite types, like structs and classes
 * lowerCaseCamelCaps for functions
 * lisp-style-identifiers for global variables.
+
+**STRINGS-1**: Keep mutable strings local. Assume, unless you know better (for a fact), that strings you got as arguments are immutable. If you have to edit strings directly for performance reasons, make a local copy. This prevents spooky-action-at-a-distance type of bugs, and makes slices all-around safer and cheaper to use.
