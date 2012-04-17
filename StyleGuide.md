@@ -22,7 +22,7 @@ Example:
 
 **STRINGS-1**: Keep mutable strings local. Assume, unless you know better (for a fact), that strings you got as arguments are immutable. If you have to edit strings directly for performance reasons, make a local copy. This prevents spooky-action-at-a-distance type of bugs, and makes slices all-around safer and cheaper to use.
 
-**SYNTAX-2**: Avoid tails. This is a generalization of **IMPORT-1**. A tail is any instance where significant information is "hidden" at the end of the function and separate from the rest. **Generally, control flow decisions should be made as early as possible in the function**. For instance, instead of
+**SYNTAX-2**: Avoid tails. This is a generalization of **IMPORT-1**. A tail is any instance where significant information is "hidden" at the end of the function and separate from the rest. **Generally, control flow decisions should be made as early as possible in the function**. For instance, replace
 
     if (auto res = foo()) {
       // lots of code;
@@ -32,7 +32,7 @@ Example:
     // nothing to do with the rest of the function.
     return null;
 
-in which case the "return null" is the tail, write
+with
 
     auto res = foo();
     if (!res) return null; // pulling the tail in front;
