@@ -3,3 +3,4 @@ Welcome to the fcc wiki! Not much here yet. Feel free to add relevant stuff, but
 * [StyleGuide](wiki/StyleGuide)
 * [FAQ](wiki/FAQ)
 * [Introduction to the language](wiki/Introduction)
+* [A List of Things that can Trip You Up](wiki/BeginnersInfo)
