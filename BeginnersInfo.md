@@ -1,4 +1,4 @@
-# A List of Things that can Trip You Up
+## A List of Things that can Trip You Up
 
 * Classes are always reference types and need to be allocated with `new`.
 That is, `Class class;` will not result in a valid object. Use `Class class = new Class;`.
