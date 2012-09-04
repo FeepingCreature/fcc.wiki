@@ -4,4 +4,5 @@ Welcome to the fcc wiki! Not much here yet. Feel free to add relevant stuff, but
 * [FAQ](wiki/FAQ)
 * [Introduction to the language](wiki/Introduction)
 * [A List of Things that can Trip You Up](wiki/BeginnersInfo)
-* [Cheatsheet (pdf)](http://feephome.no-ip.org/~feep/fcc.pdf)
+* [Cheatsheet (pdf)](http://feephome.no-ip.org/~feep/neat.pdf)
+* [Standard library documentation](http://feephome.no-ip.org/~feep/fccdoc)
