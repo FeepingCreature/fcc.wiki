@@ -8,6 +8,7 @@ Common questions and helpful answers for fcc, the Neat compiler
 
  * D is Neat's big brother. In a sense, Neat is D1.5 + i. In most cases (except iterators and some syntactic constructs), when wondering why a feature in Neat works the way it does, you can simply consult the (more plentiful) D docs on the same topic.
 
+
 * If I run with -O the compiler just hangs at some point while outputting assembly and slowly memory leaks. What's going on?
 
  * You have found an optimizer loop! They're quite rare and basically happen when two optimizer passes fight for dominance. Please post a bug report on the tracker including the complete source to reproduce the problem.
