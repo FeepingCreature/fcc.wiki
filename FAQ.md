@@ -11,4 +11,4 @@ Common questions and helpful answers for fcc, the Neat compiler
 
 * Why do coroutines get their own TLS space?
 
-TLS is a misnomer. They're not threadlocal so much as _stacklocal_, it just happens that threads are the most common construction that creates a new stack. Coroutines also create a new stack, so they get their own TLS space. This is unavoidable, necessary and the right thing as it makes things like `using scoped var=newvalue` work correctly when there's a coroutine context switch inside the using-block.
+ * TLS is a misnomer. They're not threadlocal so much as _stacklocal_, it just happens that threads are the most common construction that creates a new stack. Coroutines also create a new stack, so they get their own TLS space. This is unavoidable, necessary and the right thing as it makes things like `using scoped var=newvalue` work correctly when there's a coroutine context switch inside the using-block.
