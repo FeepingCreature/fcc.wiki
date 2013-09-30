@@ -1,5 +1,3 @@
-## Did you know?
-
 * Classes are always reference types and need to be allocated with `new`.
 That is, `Class class;` will not result in a valid object. Use `Class class = new Class;`.
 * Arrays are allocated with `new T[] length`, not `new T[length]`.
