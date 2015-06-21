@@ -11,7 +11,7 @@ Note: this guide is merely an attempt to document the "preferred Neat style". It
 Example:
     
     import std.(file, time, lib.(freetype2, opengl.(, sdl))); // good
-    import std.(lib.(opengl.(,sdl), freetype2), file, time); // bad
+    import std.(lib.(opengl.(, sdl), freetype2), file, time); // bad
 
 <a name="SYNTAX-1">**SYNTAX-1**</a>: When choosing identifier names, consider using:
 
